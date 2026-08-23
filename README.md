@@ -123,8 +123,8 @@ A **hybrid deployment** is recommended: **DistilBERT** for real-time, high-preci
 | `Text_Classification_Clustering_TF-IDF.ipynb` | Statistical baseline — Ridge, LinearSVC, K-Means, HDBSCAN on TF-IDF |
 | `Text_Classification_FastText_DistillBERT.ipynb` | Deep learning (Text CNN) & fine-tuned DistilBERT classification |
 | `Text_Clustering_SBERT.ipynb` | Semantic clustering — SBERT + UMAP + K-Means / HDBSCAN |
-| `TM_S_Report.pdf` | Full academic report (methodology, results, discussion) |
-| `TM_S_Presenatation.pdf` | Summary slide deck |
+| `TM&S_Report.pdf` | Full academic report (methodology, results, discussion) |
+| `TM&S_Presenatation.pdf` | Summary slide deck |
 
 *Note: the Jigsaw dataset and FastText embeddings (`crawl-300d-2M.vec`) are not included in this repo due to size — see [How to Run](#how-to-run) below.*
 
@@ -142,6 +142,15 @@ A **hybrid deployment** is recommended: **DistilBERT** for real-time, high-preci
 ## Tech Stack
 
 `Python` · `Pandas` · `NumPy` · `SciPy` · `Scikit-learn` · `PyTorch` · `Transformers` (DistilBERT) · `Sentence-Transformers` (SBERT) · `FastText` · `UMAP` · `HDBSCAN` · `NLTK` · `WordCloud` · `Matplotlib` / `Seaborn`
+
+---
+
+## My Contribution
+
+While this was a two-person project, my work centered on the neural and semantic side of the pipeline:
+
+- **Classification** — built the word-embedding-based supervised models: FastText / Text CNN and the fine-tuned DistilBERT
+- **Clustering** — led the semantic clustering pipeline (SBERT + UMAP + HDBSCAN)
 
 ---
 
